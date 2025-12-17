@@ -1,6 +1,7 @@
 import { useState } from "react";
-import StudentForm from "./components/StudentForm";
-import StudentTable from "./components/StudentTable";
+import "./App.css";
+import StudentForm from "./StudentForm";
+import StudentTable from "./StudentTable";
 
 function App() {
   const [students, setStudents] = useState([]);
@@ -26,19 +27,24 @@ function App() {
   };
 
   return (
-    <div style={{ padding: "20px" }}>
+  <div className="app-container">
+    <div className="student-box">
       <h2>Student Record Management</h2>
+
       <StudentForm
         onSubmit={addStudent}
         editData={editIndex !== null ? students[editIndex] : null}
       />
+
       <StudentTable
         students={students}
         onDelete={deleteStudent}
         onEdit={editStudent}
       />
     </div>
-  );
+  </div>
+);
+
 }
 
 export default App;
