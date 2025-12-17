@@ -186,6 +186,8 @@ export default StudentTable;
 ```
 
 ### Output
+<img width="1919" height="1015" alt="image" src="https://github.com/user-attachments/assets/5bebd66a-4fd8-4dfd-8d60-fdffe12212ee" />
+
 
 ### Result
 Thus, a Student Record Management System was successfully developed using React.
